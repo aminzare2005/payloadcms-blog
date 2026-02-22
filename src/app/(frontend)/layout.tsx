@@ -1,17 +1,21 @@
-import React from 'react'
+import { ReactNode } from 'react'
+import { ThemeProvider } from 'next-themes'
+import './global.css'
 
 export const metadata = {
-  description: 'A blank template using Payload in a Next.js app.',
-  title: 'Payload Blank Template',
+  description: 'Blog Template',
+  title: 'Blog Template + PayloadCMS',
 }
 
-export default async function RootLayout(props: { children: React.ReactNode }) {
+export default async function RootLayout(props: { children: ReactNode }) {
   const { children } = props
 
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body>
-        <main>{children}</main>
+        <ThemeProvider>
+          <main className="max-w-2xl mx-auto px-4 pb-8 pt-20 min-h-dvh">{children}</main>
+        </ThemeProvider>
       </body>
     </html>
   )

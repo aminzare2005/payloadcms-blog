@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@theme {
+    --color-dimmed: theme("colors.zinc.800");
+}
