@@ -9,8 +9,8 @@ export default async function BlogPostPage() {
         <article>
           <header className="pb-8">
             <div className="inline-flex pb-4 items-center gap-2 text-md opacity-80">
-              <Link title="Home Page" href={'/'}>
-                See All Articles
+              <Link title="Home Page" href={'/blog'}>
+                See All Blogs
               </Link>
             </div>
             <h1 className="text-5xl font-bold mb-6 leading-tight">

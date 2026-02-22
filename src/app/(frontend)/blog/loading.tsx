@@ -1,4 +1,4 @@
-import { ArticleCardSkeleton } from './blog/_components/article-card'
+import { ArticleCardSkeleton } from './_components/article-card'
 
 export default async function HomePage() {
   return (
